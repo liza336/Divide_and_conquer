@@ -1,0 +1,5 @@
+quicksort(low, high):
+    if low < high:
+        mid = partition(low, high)
+        quicksort(low, mid - 1)
+        quicksort(mid + 1, high)
